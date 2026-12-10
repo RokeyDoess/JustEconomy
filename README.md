@@ -1,5 +1,10 @@
 # JustEconomy
 
+[![Paper 26.3](https://img.shields.io/badge/Paper-26.3-21b8b6)](https://papermc.io/downloads/paper)
+[![Java 25](https://img.shields.io/badge/Java-25-orange)](https://docs.papermc.io/paper/getting-started/)
+[![Build](https://img.shields.io/github/actions/workflow/status/RokeyDoess/JustEconomy/build.yml?branch=main)](https://github.com/RokeyDoess/JustEconomy/actions/workflows/build.yml)
+[![GPLv3](https://img.shields.io/badge/License-GPLv3-blue)](LICENSE)
+
 A Paper economy provider with payments, spawn, teleport requests, and configurable command costs and standstill timers.
 
 JustEconomy stores one balance per player across all worlds and exposes it through Vault. It works independently of [JustJobs](https://github.com/RokeyDoess/JustJobs), or alongside it as the provider for job earnings.
@@ -36,6 +41,6 @@ Use Java 25 and run `./mvnw verify` (`.\mvnw.cmd verify` on Windows). The curren
 
 The test suite covers monetary precision, concurrent transfers, rollback, backups, storage failures, imports, and configuration validation. [Development checks](docs/development.md) describes the isolated Paper/VaultUnlocked/JustJobs integration suite and its limits.
 
-## License
+## Project links
 
-[GNU General Public License v3.0](LICENSE).
+[Getting help](SUPPORT.md) · [Contributing](CONTRIBUTING.md) · [Community guidelines](CODE_OF_CONDUCT.md) · [Security](SECURITY.md) · [License](LICENSE)

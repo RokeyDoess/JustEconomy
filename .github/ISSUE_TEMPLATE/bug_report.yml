@@ -1,0 +1,48 @@
+name: Bug report
+description: Report a reproducible problem with JustEconomy.
+labels:
+  - bug
+body:
+  - type: markdown
+    attributes:
+      value: Search existing issues first. If this could be a security problem, follow the [security policy](https://github.com/RokeyDoess/JustEconomy/security/policy).
+  - type: input
+    id: plugin-version
+    attributes:
+      label: JustEconomy version
+      description: Enter the version shown on startup or in the plugin JAR name.
+    validations:
+      required: true
+  - type: textarea
+    id: environment
+    attributes:
+      label: Server setup
+      description: Include your Paper build, Java version, Vault or VaultUnlocked version, and any other economy or command plugins involved.
+    validations:
+      required: true
+  - type: textarea
+    id: behavior
+    attributes:
+      label: What happened?
+      description: Describe what you saw and what you expected to happen.
+    validations:
+      required: true
+  - type: textarea
+    id: reproduce
+    attributes:
+      label: How can we reproduce it?
+      description: Include the commands, permissions, and any fees, timers, or migration steps involved.
+    validations:
+      required: true
+  - type: textarea
+    id: logs
+    attributes:
+      label: Relevant output
+      description: Include relevant console output or the message shown to players. Remove private information before sharing.
+      render: text
+  - type: textarea
+    id: settings
+    attributes:
+      label: Relevant settings
+      description: Include only the affected command settings or economy options. Omit balances and player records. Share a small excerpt with private details removed.
+      render: yaml
